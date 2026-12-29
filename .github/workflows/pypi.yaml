@@ -20,7 +20,9 @@ jobs:
                 fetch-depth: 0
 
             - name: Set up uv
-              uses: astral-sh/setup-uv@v10
+              uses: astral-sh/setup-uv@v1
+              with:
+                version: "latest"
 
             - name: Build distributions
               run: uv build

@@ -12,6 +12,7 @@ jobs:
     publish:
         name: Build and publish package
         runs-on: ubuntu-latest
+        environment: pypi
         steps:
             - name: Check out source
               uses: actions/checkout@v4

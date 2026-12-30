@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "lejepa"
 dynamic = ["version"]
-dependencies = ["torch", "numpy", "loguru", "pytest"]
+dependencies = ["torch", "numpy", "loguru", "pytest", "scipy"]
 requires-python = ">=3.8"
 authors = [
   {name = "Randall Balestriero", email = "randallbalestriero@gmail.com"},
